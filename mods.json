@@ -1,0 +1,47 @@
+{
+  "mods": [
+    {
+      "id": "imblocker-original",
+      "side": "client"
+    },
+    {
+      "id": "Wb5oqrBJ",
+      "side": "client"
+    },
+    {
+      "id": "what-are-they-up-to",
+      "side": "both"
+    },
+    {
+      "id": "simple-voice-chat",
+      "side": "both"
+    },
+    {
+      "id": "yn9u3ypm",
+      "side": "server"
+    },
+    {
+      "id": "sml2FMaA",
+      "side": "server"
+    },
+    {
+      "id": "ledger",
+      "side": "server"
+    },
+    {
+      "id": "advanced-backups",
+      "side": "server"
+    },
+    {
+      "id": "chunky",
+      "side": "server"
+    },
+    {
+      "id": "spark",
+      "side": "server"
+    }
+  ],
+  "ownMod": {
+    "sha512": "897523c304d2bf9e49d58327c3b51e65fb8b9d6f216e4bed24a1c8c7af79d6b093e1a23040a5dc925fd4a717d91cce997af0d7a3d72637b39e7c3b60a05bb50f"
+  }
+}
